@@ -1,0 +1,25 @@
+# Sensitive configurations (contains webhook secrets)
+.env
+
+# Persistent browser context (contains your active LinkedIn login session/cookies - DO NOT PUSH!)
+linkedin_profile_context/
+
+# Python compilation files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Scraper output files (local run caches)
+experience.html
+experience.json
+experience.md
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS-specific system files
+.DS_Store
+Thumbs.db
